@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0189-rotate-array) |
+| [0212-word-search-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0212-word-search-ii) |
 | [0238-product-of-array-except-self](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0287-find-the-duplicate-number) |
 | [0410-split-array-largest-sum](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0410-split-array-largest-sum) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0052-n-queens-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0090-subsets-ii) |
+| [0212-word-search-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0212-word-search-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0037-sudoku-solver) |
+| [0212-word-search-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0212-word-search-ii) |
 | [2965-find-missing-and-repeated-values](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2965-find-missing-and-repeated-values) |
 ## Dancing Links
 |  |
@@ -188,4 +191,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0075-sort-colors) |
+## String
+|  |
+| ------- |
+| [0212-word-search-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0212-word-search-ii) |
+## Trie
+|  |
+| ------- |
+| [0212-word-search-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0212-word-search-ii) |
 <!---LeetCode Topics End-->
