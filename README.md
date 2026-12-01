@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0131-palindrome-partitioning) |
 | [0212-word-search-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0212-word-search-ii) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0037-sudoku-solver) |
+| [0079-word-search](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0079-word-search) |
 | [0212-word-search-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0212-word-search-ii) |
 | [2965-find-missing-and-repeated-values](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2965-find-missing-and-repeated-values) |
 ## Dancing Links
@@ -202,10 +205,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0131-palindrome-partitioning) |
 | [0212-word-search-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0212-word-search-ii) |
 ## Trie
 |  |
 | ------- |
 | [0212-word-search-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0212-word-search-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
