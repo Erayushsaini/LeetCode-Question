@@ -29,8 +29,23 @@ public:
         return false;
     }
     bool exist(vector<vector<char>>& board, string word) {
-        vector<vector<int>> checker(board.size(),vector<int>(board[0].size(),0));
+        vector<vector<int>> checker(board.size(),vector<int>(board[0].size(),0));  //instead of using the checker you can also change the current element with the # and store its original value in the temp and if not got true than can chnage again to previous value using the temp
+        int r=board.size();
+        int c=board[0].size();
 
+
+//two egde cases 
+        if(r*c <word.length()) {
+            return false;
+        }
+        if(r+c==2){
+            if(board[0][0]==word[0]) {
+                return true;
+            }else {
+                return false;
+            }
+            
+        }
         for(int i=0;i<board.size();i++) {
             for(int j=0;j<board[0].size();j++) {
                 if(search(board,checker,word,i,j,0)) {
