@@ -2,7 +2,7 @@ class Solution {
 public:
 
 //use of the merge sort 
-
+//Returning a vector by value can cause copying automatically, depending on the return expression and compiler optimizations so can give tle if return a vector so just pass nums by refernce 
     void merge(vector<int> & nums,int str,int mid,int end) {
         int i=str;
         int j=mid+1;
