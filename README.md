@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0875-koko-eating-bananas) |
+| [0912-sort-an-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0912-sort-an-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Erayushsaini/LeetCode-Question/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2302-count-subarrays-with-score-less-than-k) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0169-majority-element) |
+| [0912-sort-an-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0912-sort-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0169-majority-element) |
+| [0912-sort-an-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0912-sort-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -222,4 +225,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2149-rearrange-array-elements-by-sign) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
