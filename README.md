@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0054-spiral-matrix) |
+| [0074-search-a-2d-matrix](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0079-word-search) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0035-search-insert-position) |
+| [0074-search-a-2d-matrix](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0287-find-the-duplicate-number) |
 | [0410-split-array-largest-sum](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0410-split-array-largest-sum) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0054-spiral-matrix) |
+| [0074-search-a-2d-matrix](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0079-word-search) |
 | [0212-word-search-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0212-word-search-ii) |
 | [2965-find-missing-and-repeated-values](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2965-find-missing-and-repeated-values) |
