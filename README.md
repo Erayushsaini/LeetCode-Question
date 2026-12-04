@@ -258,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0567-permutation-in-string) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Erayushsaini/LeetCode-Question/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [4030-check-ascii-palindromic](https://github.com/Erayushsaini/LeetCode-Question/tree/master/4030-check-ascii-palindromic) |
 ## Trie
 |  |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0054-spiral-matrix) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Erayushsaini/LeetCode-Question/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Heap (Priority Queue)
 |  |
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0155-min-stack) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Erayushsaini/LeetCode-Question/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Design
 |  |
 | ------- |
