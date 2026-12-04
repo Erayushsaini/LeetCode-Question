@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0079-word-search) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0037-sudoku-solver) |
+| [0054-spiral-matrix](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0079-word-search) |
 | [0212-word-search-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0212-word-search-ii) |
 | [2965-find-missing-and-repeated-values](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2965-find-missing-and-repeated-values) |
@@ -235,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Heap (Priority Queue)
 |  |
