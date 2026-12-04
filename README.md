@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0137-single-number-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0645-set-mismatch) |
+| [4030-check-ascii-palindromic](https://github.com/Erayushsaini/LeetCode-Question/tree/master/4030-check-ascii-palindromic) |
 ## Two Pointers
 |  |
 | ------- |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0567-permutation-in-string) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2149-rearrange-array-elements-by-sign) |
+| [4030-check-ascii-palindromic](https://github.com/Erayushsaini/LeetCode-Question/tree/master/4030-check-ascii-palindromic) |
 ## Sorting
 |  |
 | ------- |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0567-permutation-in-string) |
+| [4030-check-ascii-palindromic](https://github.com/Erayushsaini/LeetCode-Question/tree/master/4030-check-ascii-palindromic) |
 ## Trie
 |  |
 | ------- |
