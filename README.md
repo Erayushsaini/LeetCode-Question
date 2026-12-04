@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0344-reverse-string) |
+| [0443-string-compression](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0443-string-compression) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Sorting
 |  |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0151-reverse-words-in-a-string) |
 | [0212-word-search-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0212-word-search-ii) |
 | [0344-reverse-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0344-reverse-string) |
+| [0443-string-compression](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0443-string-compression) |
 ## Trie
 |  |
 | ------- |
