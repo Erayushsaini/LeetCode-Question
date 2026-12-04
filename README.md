@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0204-count-primes) |
