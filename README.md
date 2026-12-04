@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0204-count-primes) |
 | [0212-word-search-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0212-word-search-ii) |
 | [0238-product-of-array-except-self](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0287-find-the-duplicate-number) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0204-count-primes) |
 | [0509-fibonacci-number](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0509-fibonacci-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2965-find-missing-and-repeated-values) |
 ## Recursion
@@ -269,4 +271,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0493-reverse-pairs) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
