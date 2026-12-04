@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0875-koko-eating-bananas) |
+| [0888-fair-candy-swap](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0888-fair-candy-swap) |
 | [0912-sort-an-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0912-sort-an-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Erayushsaini/LeetCode-Question/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0169-majority-element) |
 | [0645-set-mismatch](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0645-set-mismatch) |
+| [0888-fair-candy-swap](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0888-fair-candy-swap) |
 | [0912-sort-an-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0912-sort-an-array) |
 ## Hash Table
 |  |
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0645-set-mismatch) |
+| [0888-fair-candy-swap](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0888-fair-candy-swap) |
 | [2965-find-missing-and-repeated-values](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2965-find-missing-and-repeated-values) |
 ## Prefix Sum
 |  |
@@ -161,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0875-koko-eating-bananas) |
+| [0888-fair-candy-swap](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0888-fair-candy-swap) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Erayushsaini/LeetCode-Question/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2302-count-subarrays-with-score-less-than-k) |
 ## Backtracking
