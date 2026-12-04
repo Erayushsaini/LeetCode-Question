@@ -5,8 +5,6 @@ public:
 
         int actualSum=n*(n+1)/2;
 
-        vector<int> ans;
-
         unordered_set<int> s;
         
         int sum=0;
@@ -23,13 +21,11 @@ public:
 
         }
 
-        ans.push_back(dupli);
-
         int miss=0;
         miss=actualSum-sum+dupli;
 
-        ans.push_back(miss);
+    
 
-        return ans;
+        return {dupli,miss};
     }
 };
