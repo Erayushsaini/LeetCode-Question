@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0567-permutation-in-string) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Sorting
 |  |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0037-sudoku-solver) |
 | [0169-majority-element](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0169-majority-element) |
 | [0560-subarray-sum-equals-k](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0645-set-mismatch) |
 | [2965-find-missing-and-repeated-values](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2965-find-missing-and-repeated-values) |
 ## Prefix Sum
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0567-permutation-in-string) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Erayushsaini/LeetCode-Question/tree/master/2302-count-subarrays-with-score-less-than-k) |
 ## Algorithm X
 |  |
@@ -244,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0212-word-search-ii) |
 | [0344-reverse-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/Erayushsaini/LeetCode-Question/tree/master/0567-permutation-in-string) |
 ## Trie
 |  |
 | ------- |
