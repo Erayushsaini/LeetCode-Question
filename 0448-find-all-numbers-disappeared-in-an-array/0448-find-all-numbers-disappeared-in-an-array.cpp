@@ -10,12 +10,12 @@ public:
         }
 
         for(int i=0;i<n;i++) {
-            int tar=nums[i];
-            m[tar]++;
+            int ele=nums[i];
+            m[ele]++;
         }
-        for(auto i=m.begin();i!=m.end();i++) {
-            if(i->second==0) {
-                ans.push_back(i->first);
+        for(auto i :m) {
+            if(i.second==0) {
+                ans.push_back(i.first);
             }
         }
         return ans;
