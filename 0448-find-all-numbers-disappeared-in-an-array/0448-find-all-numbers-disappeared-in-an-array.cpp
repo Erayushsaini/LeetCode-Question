@@ -13,9 +13,9 @@ public:
             int ele=nums[i];
             m[ele]++;
         }
-        for(auto i :m) {
-            if(i.second==0) {
-                ans.push_back(i.first);
+        for(auto i=m.begin();i!=m.end();i++) {
+            if(i->second==0) {
+                ans.push_back(i->first);
             }
         }
         return ans;
