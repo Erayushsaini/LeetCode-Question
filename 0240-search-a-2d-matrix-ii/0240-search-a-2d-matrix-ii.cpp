@@ -1,20 +1,18 @@
 class Solution {
 public:
-    bool searchMatrix(vector<vector<int>>& mat, int target) {
-        int m=mat.size();
-        int n=mat[0].size();
-
+    bool searchMatrix(vector<vector<int>>& arr, int tar) {
+        int c=arr[0].size()-1; //this is the stair case method 
         int r=0;
-        int c=n-1;
-        while(c>=0 && r<m){
-            if(target==mat[r][c]){
+
+        while(r<arr.size() && c>=0) {
+            if(tar==arr[r][c]) {
                 return true;
-            }else if(target <mat[r][c]){
+            }else if(tar<arr[r][c]) {
                 c--;
-            }else{
+            }else {
                 r++;
             }
         }
         return false;
-    }    
+    }
 };
